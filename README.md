@@ -212,3 +212,11 @@ SQLite is used as the development database.
 - Live flight tracking API integration
 - Celery-based email notifications
 - Production database configuration
+
+
+
+## Project Demo Video
+
+Watch the working demonstration of the AirBooking application:
+
+[Watch AirBooking Demo](https://drive.google.com/file/d/1q4rdLtrwPJ_tGavQkPgB3XCCRUfdJbt2/view?usp=sharing)
